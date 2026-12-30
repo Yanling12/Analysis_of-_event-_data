@@ -1,0 +1,10 @@
+Analysis of event data
+
+
+Event data were used for dispersion curve extraction in Liang et al.(2026) https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2026JB034275. Here are the processing code of event data.
+
+1. regional_event_lst: event list
+2. 1_download_eventdata_gfz_iris.ipynb: download and process event data from GFZ and IRIS
+3. 2_retrieve_event_data_fromCNSD.ipynb: retrieve event waveform from existing CNSD time series data
+4. 3_move_CNSDdata_to_GfzIris.ipynb: merge CNSDdata with GFZ,IRIS data
+5. 4_Preprocessing_mseed2sac.ipynb: preprocess mseed data and tranfer mseed format into sac format
