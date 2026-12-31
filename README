@@ -8,3 +8,4 @@ Event data were used for dispersion curve extraction in Liang et al.(2026) https
 3. 2_retrieve_event_data_fromCNSD.ipynb: retrieve event waveform from existing CNSD time series data
 4. 3_move_CNSDdata_to_GfzIris.ipynb: merge CNSDdata with GFZ,IRIS data
 5. 4_Preprocessing_mseed2sac.ipynb: preprocess mseed data and tranfer mseed format into sac format
+6. Loop_plot_single_event_waveform.py: plot event waveform to manually check and inspect, example:6C.GF13..HHZ__20191120T205357Z__20191120T213357Z.sac.png
